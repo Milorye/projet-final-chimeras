@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clinique BonPasteur | Soins médicaux d'excellence</title>
+    <meta name="description" content="Bienvenue à la Clinique BonPasteur, votre destination de confiance pour des soins de santé de qualité, la prise de rendez-vous en ligne, et l'accès à votre dossier patient.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Boxicons for icons -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <i class='bx bx-plus-medical'></i>
+                <span>BonPasteur</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Accueil</a></li>
+                <li><a href="#services">Spécialités</a></li>
+                <li><a href="#doctors">Médecins</a></li>
+                <li><a href="#news">Actualités</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="btn btn-outline" onclick="openLoginModal()"><i class='bx bx-user'></i> Dossier Patient</button>
+                <button class="btn btn-primary" onclick="openAppointmentModal()">Prendre Rendez-vous</button>
+                <button class="mobile-toggle"><i class='bx bx-menu'></i></button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero">
+        <div class="hero-content reveal">
+            <div class="badge">Santé & Bien-être</div>
+            <h1>Votre santé, notre <span class="text-gradient">priorité absolue</span>.</h1>
+            <p>Découvrez une nouvelle manière de concevoir la santé. Prenez rendez-vous en quelques clics, consultez nos spécialistes et accédez à votre dossier médical en toute sécurité.</p>
+            <div class="hero-buttons">
+                <button class="btn btn-primary btn-large" onclick="openAppointmentModal()">Réserver une consultation</button>
+                <a href="#services" class="btn btn-secondary btn-large">Découvrir nos services</a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <h3>24/7</h3>
+                    <p>Urgences</p>
+                </div>
+                <div class="stat-item">
+                    <h3>50+</h3>
+                    <p>Spécialistes</p>
+                </div>
+                <div class="stat-item">
+                    <h3>15k+</h3>
+                    <p>Patients satisfaits</p>
+                </div>
+            </div>
+        </div>
+        <div class="hero-image reveal right">
+            <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Bâtiment moderne de la Clinique BonPasteur" class="main-hospital-img">
+            <div class="glass-card doctor-card-promo">
+                <div class="doctor-avatar"></div>
+                <div>
+                    <h4>Dr. Sophie Martin</h4>
+                    <p>Cardiologue - Disponible</p>
+                </div>
+            </div>
+            <div class="glass-card appointment-card-promo">
+                <i class='bx bx-calendar-check'></i>
+                Rendez-vous confirmé
+            </div>
+        </div>
+    </header>
+
+    <!-- Services Section -->
+    <section id="services" class="section">
+        <div class="section-header reveal">
+            <h2>Nos <span class="text-gradient">Spécialités</span></h2>
+            <p>Une expertise médicale complète pour vous accompagner à chaque étape de votre vie.</p>
+        </div>
+        <div class="services-grid">
+            <div class="service-card reveal fade-up" style="--delay: 0.1s">
+                <div class="icon-wrapper"><i class='bx bxs-heart'></i></div>
+                <h3>Cardiologie</h3>
+                <p>Diagnostics, traitements médicaux et suivi des maladies du cœur et des vaisseaux.</p>
+                <a href="#" class="learn-more">En savoir plus <i class='bx bx-right-arrow-alt'></i></a>
+            </div>
+            <div class="service-card reveal fade-up" style="--delay: 0.2s">
+                <div class="icon-wrapper"><i class='bx bxs-baby-carriage'></i></div>
+                <h3>Pédiatrie</h3>
+                <p>Soins spécialisés pour les nourrissons, enfants et adolescents dans un cadre rassurant.</p>
+                <a href="#" class="learn-more">En savoir plus <i class='bx bx-right-arrow-alt'></i></a>
+            </div>
+            <div class="service-card reveal fade-up" style="--delay: 0.3s">
+                <div class="icon-wrapper"><i class='bx bx-brain'></i></div>
+                <h3>Neurologie</h3>
+                <p>Prise en charge experte des troubles du système nerveux central et périphérique.</p>
+                <a href="#" class="learn-more">En savoir plus <i class='bx bx-right-arrow-alt'></i></a>
+            </div>
+            <div class="service-card reveal fade-up" style="--delay: 0.4s">
+                <div class="icon-wrapper"><i class='bx bx-plus-medical'></i></div>
+                <h3>Chirurgie Générale</h3>
+                <p>Interventions chirurgicales de pointe réalisées dans des blocs opératoires ultra-modernes.</p>
+                <a href="#" class="learn-more">En savoir plus <i class='bx bx-right-arrow-alt'></i></a>
+            </div>
+            <div class="service-card reveal fade-up" style="--delay: 0.5s">
+                <div class="icon-wrapper"><i class='bx bxs-flask'></i></div>
+                <h3>Laboratoire</h3>
+                <p>Analyses médicales complètes avec résultats rapides en ligne via votre espace patient.</p>
+                <a href="#" class="learn-more">En savoir plus <i class='bx bx-right-arrow-alt'></i></a>
+            </div>
+            <div class="service-card reveal fade-up" style="--delay: 0.6s">
+                <div class="icon-wrapper"><i class='bx bx-pulse'></i></div>
+                <h3>Urgences 24/7</h3>
+                <p>Une équipe réactive et préparée pour répondre à toutes les situations d'urgence médicale.</p>
+                <a href="#" class="learn-more">En savoir plus <i class='bx bx-right-arrow-alt'></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Doctors Section -->
+    <section id="doctors" class="section bg-light">
+        <div class="section-header reveal">
+            <h2>Nos <span class="text-gradient">Médecins</span></h2>
+            <p>Rencontrez notre équipe de professionnels dévoués et hautement qualifiés.</p>
+        </div>
+        <div class="doctors-slider reveal">
+            <div class="doctor-profile">
+                <div class="doctor-image doc-1"></div>
+                <div class="doctor-info">
+                    <h3>Dr. Thomas Dubois</h3>
+                    <span class="specialty">Chirurgien Orthopédiste</span>
+                    <p>Ancien chef de clinique, expert en chirurgie prothétique de la hanche et du genou.</p>
+                    <button class="btn btn-primary btn-sm mt-3" onclick="openAppointmentModal('Dr. Thomas Dubois')">Prendre RDV</button>
+                </div>
+            </div>
+            <div class="doctor-profile">
+                <div class="doctor-image doc-2"></div>
+                <div class="doctor-info">
+                    <h3>Dr. Aline Lemoine</h3>
+                    <span class="specialty">Pédiatre</span>
+                    <p>Spécialisée en néonatologie et dans le suivi du développement de l'enfant.</p>
+                    <button class="btn btn-primary btn-sm mt-3" onclick="openAppointmentModal('Dr. Aline Lemoine')">Prendre RDV</button>
+                </div>
+            </div>
+            <div class="doctor-profile">
+                <div class="doctor-image doc-3"></div>
+                <div class="doctor-info">
+                    <h3>Dr. Jean Dupont</h3>
+                    <span class="specialty">Cardiologue</span>
+                    <p>Spécialiste en rythmologie et imagerie cardiovasculaire non invasive.</p>
+                    <button class="btn btn-primary btn-sm mt-3" onclick="openAppointmentModal('Dr. Jean Dupont')">Prendre RDV</button>
+                </div>
+            </div>
+            <div class="doctor-profile">
+                <div class="doctor-image doc-4"></div>
+                <div class="doctor-info">
+                    <h3>Dr. Marie Curie</h3>
+                    <span class="specialty">Radiologue</span>
+                    <p>Experte en imagerie par résonance magnétique (IRM) et échographie.</p>
+                    <button class="btn btn-primary btn-sm mt-3" onclick="openAppointmentModal('Dr. Marie Curie')">Prendre RDV</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Patient Portal Promo -->
+    <section id="patient-portal" class="section portal-section">
+        <div class="portal-content reveal">
+            <h2>Votre Santé, Dans Votre <span class="text-gradient">Poche</span></h2>
+            <p>Accédez à notre plateforme en ligne pour gérer facilement votre parcours de soins. Fini les longues attentes au téléphone, tout est centralisé pour vous faciliter la vie.</p>
+            <ul class="portal-features">
+                <li><i class='bx bx-check-circle'></i> Historique des consultations</li>
+                <li><i class='bx bx-check-circle'></i> Résultats d'analyses en temps réel</li>
+                <li><i class='bx bx-check-circle'></i> Ordonnances numériques</li>
+                <li><i class='bx bx-check-circle'></i> Messagerie sécurisée avec vos médecins</li>
+            </ul>
+            <button class="btn btn-primary mt-4" onclick="openLoginModal()">Accéder à mon dossier</button>
+        </div>
+        <div class="portal-mockup reveal right">
+            <div class="mockup-frame">
+                <div class="mockup-header">Espace Patient</div>
+                <div class="mockup-body">
+                    <div class="m-card">Prochain RDV : Demain, 14h00</div>
+                    <div class="m-card">Résultats d'imagerie : Disponibles</div>
+                    <div class="m-card">Ordonnance : Dr. Martin</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- News Section -->
+    <section id="news" class="section">
+        <div class="section-header reveal">
+            <h2>Conseils & <span class="text-gradient">Actualités</span></h2>
+            <p>Restez informé des dernières nouveautés médicales et découvrez nos conseils santé.</p>
+        </div>
+        <div class="news-grid reveal">
+            <article class="news-card">
+                <div class="news-img news-1"></div>
+                <div class="news-content">
+                    <span class="news-date">24 Mars 2026</span>
+                    <h3>Comment prévenir la fatigue printanière</h3>
+                    <p>Découvrez nos 5 conseils essentiels pour booster votre système immunitaire et retrouver votre énergie pour la nouvelle saison.</p>
+                    <a href="#" class="read-more">Lire l'article</a>
+                </div>
+            </article>
+            <article class="news-card">
+                <div class="news-img news-2"></div>
+                <div class="news-content">
+                    <span class="news-date">18 Mars 2026</span>
+                    <h3>Nouveaux équipements d'IRM</h3>
+                    <p>La clinique s'équipe des dernières technologies en matière d'imagerie médicale pour des diagnostics encore plus précis.</p>
+                    <a href="#" class="read-more">Lire l'article</a>
+                </div>
+            </article>
+            <article class="news-card">
+                <div class="news-img news-3"></div>
+                <div class="news-content">
+                    <span class="news-date">10 Mars 2026</span>
+                    <h3>Alimentation équilibrée : Mythes et réalités</h3>
+                    <p>Notre nutritionniste démêle le vrai du faux sur les régimes à la mode et vous livre les clés d'une alimentation saine au quotidien.</p>
+                    <a href="#" class="read-more">Lire l'article</a>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- Contact & Footer -->
+    <footer id="contact" class="footer">
+        <div class="footer-top reveal">
+            <div class="footer-info">
+                <div class="logo footer-logo">
+                    <i class='bx bx-plus-medical'></i>
+                    <span>BonPasteur</span>
+                </div>
+                <p>Clinique d'excellence au service de votre bien-être. Établissement certifié offrant des soins pluridisciplinaires.</p>
+                <div class="social-links">
+                    <a href="#"><i class='bx bxl-facebook'></i></a>
+                    <a href="#"><i class='bx bxl-twitter'></i></a>
+                    <a href="#"><i class='bx bxl-instagram'></i></a>
+                    <a href="#"><i class='bx bxl-linkedin'></i></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h3>Liens Rapides</h3>
+                <ul>
+                    <li><a href="#home">Accueil</a></li>
+                    <li><a href="#services">Spécialités</a></li>
+                    <li><a href="#doctors">L'équipe Médicale</a></li>
+                    <li><a href="#" onclick="openLoginModal(event)">Dossier Patient</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h3>Contactez-nous</h3>
+                <ul>
+                    <li><i class='bx bx-map'></i> 123 Avenue de la Santé, 75000 Paris</li>
+                    <li><i class='bx bx-phone'></i> 01 23 45 67 89</li>
+                    <li><i class='bx bx-envelope'></i> contact@clinique-bonpasteur.fr</li>
+                    <li><i class='bx bx-time-five'></i> Urgences: 24h/24, 7j/7</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Clinique BonPasteur. Tous droits réservés. (Site fictif pour projet d'étude)</p>
+        </div>
+    </footer>
+
+    <!-- Modals -->
+    <!-- Appointment Modal -->
+    <div class="modal" id="appointmentModal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeModals()">&times;</span>
+            <div class="modal-header">
+                <h2>Prendre un <span class="text-gradient">Rendez-vous</span></h2>
+                <p>Remplissez ce formulaire pour réserver votre consultation.</p>
+            </div>
+            <form id="appointmentForm" onsubmit="submitAppointment(event)">
+                <div class="form-group">
+                    <label for="appName">Nom complet</label>
+                    <input type="text" id="appName" required placeholder="Jean Dupont">
+                </div>
+                <div class="form-group">
+                    <label for="appEmail">Email</label>
+                    <input type="email" id="appEmail" required placeholder="jean.dupont@email.com">
+                </div>
+                <div class="form-group">
+                    <label for="appPhone">Téléphone</label>
+                    <input type="tel" id="appPhone" required placeholder="06 12 34 56 78">
+                </div>
+                <div class="form-group">
+                    <label for="appSpecialty">Service / Médecin</label>
+                    <select id="appSpecialty">
+                        <option value="">Sélectionnez un service</option>
+                        <option value="cardio">Cardiologie</option>
+                        <option value="pediatrie">Pédiatrie</option>
+                        <option value="neuro">Neurologie</option>
+                        <option value="chir">Chirurgie Générale</option>
+                        <option value="dr-dubois">Dr. Thomas Dubois</option>
+                        <option value="dr-lemoine">Dr. Aline Lemoine</option>
+                        <option value="dr-dupont">Dr. Jean Dupont</option>
+                        <option value="dr-curie">Dr. Marie Curie</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="appDate">Date souhaitée</label>
+                    <input type="date" id="appDate" required>
+                </div>
+                <button type="submit" class="btn btn-primary btn-full mt-3">Confirmer la demande</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Login/Patient Portal Modal -->
+    <div class="modal" id="loginModal">
+        <div class="modal-content modal-small">
+            <span class="close-modal" onclick="closeModals()">&times;</span>
+            <div class="modal-header text-center">
+                <i class='bx bx-user-circle' style="font-size: 3rem; color: var(--primary);"></i>
+                <h2>Connexion <span class="text-gradient">Patient</span></h2>
+                <p>Accédez à votre espace sécurisé</p>
+            </div>
+            <form id="loginForm" onsubmit="submitLogin(event)">
+                <div class="form-group">
+                    <label for="loginId">Identifiant (Email ou Numéro Patient)</label>
+                    <input type="text" id="loginId" required>
+                </div>
+                <div class="form-group">
+                    <label for="loginPass">Mot de passe</label>
+                    <input type="password" id="loginPass" required>
+                </div>
+                <div class="form-flex mt-2">
+                    <label class="checkbox-container">
+                        <input type="checkbox"> Se souvenir de moi
+                    </label>
+                    <a href="#" class="forgot-pass">Mot de passe oublié ?</a>
+                </div>
+                <button type="submit" class="btn btn-primary btn-full mt-4">Se connecter</button>
+                <p class="text-center mt-3" style="font-size: 0.9rem;">
+                    Nouveau patient ? <a href="#" onclick="alert('La création de compte est disponible lors de votre première consultation physique.')">Créer un compte</a>
+                </p>
+            </form>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast">Action effectuée avec succès !</div>
+
+    <!-- Script -->
+    <script src="js/script.js"></script>
+</body>
+</html>
